@@ -1,0 +1,12 @@
+{
+  "appId": "com.smartrt.mobile",
+  "appName": "Smart RT",
+  "webDir": "build",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

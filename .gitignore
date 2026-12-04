@@ -1,0 +1,12 @@
+smart/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+node_modules/
+build/
+coverage/
+dist/
+.pip-tmp/

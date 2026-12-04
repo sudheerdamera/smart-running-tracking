@@ -1,0 +1,11 @@
+{
+  "short_name": "Smart RT",
+  "name": "Smart RT · Run and Recover",
+  "icons": [
+    { "src": "smart-rt-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#152019",
+  "background_color": "#f4f6f1"
+}
